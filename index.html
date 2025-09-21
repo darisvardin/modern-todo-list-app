@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <h1>To-Do List</h1>
+            <p>Stay organized and productive</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" class="task-input" id="taskInput" placeholder="Add a new task..." maxlength="200">
+                <button class="add-btn" id="addBtn">
+                    <span>+</span>
+                    Add Task
+                </button>
+            </div>
+        </div>
+
+        <div class="task-list-container">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div class="task-list" id="taskList">
+                <div class="empty-state" id="emptyState">
+                    <div class="empty-state-icon">📝</div>
+                    <p>No tasks yet. Add one above to get started!</p>
+                </div>
+            </div>
+
+            
+        </div>
+        <div class="task-count" id="taskCount">
+            0 tasks remaining
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
